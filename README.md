@@ -30,3 +30,7 @@ python3 voicevox_reader.py ./articles --host http://localhost:50021
 ```
 
 `--output` を使わない場合、macOSでは `afplay`、Linuxでは `paplay` または `aplay`、WindowsではPowerShellのWAV再生機能で再生します。話者IDはVOICEVOX Engineの `/speakers` APIで確認できます。
+
+## 四季報調査ファイルの形式
+
+四季報企業の調査結果をVOICEVOXで読み上げるファイルに出力する場合は、[`templates/shikiho-company.md`](templates/shikiho-company.md) の形式を使います。1社ごとに証券コードと企業名、直近4期の経常利益、特色、最新号の四季報コメント、出典を記載してください。読み上げの前置きになる対象号・対象範囲・単位の注記は各ファイルに含めず、単位は経常利益の項目名に記載します。
